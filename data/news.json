@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-05T14:30:07",
+  "updated": "2026-12-08T07:11:16",
   "items": [
+    {
+      "id": "cab1f6e8",
+      "title": "Gemeinsamer RP-Abend",
+      "text": "Seid gegrüßt, Abenteurer!\n\nAm Samstag, den 12.12. um 21:00 Uhr möchten wir gemeinsam in die Welt von Aetheria eintauchen.\n\nPackt eure Geschichten, Ideen und Charaktere ein und freut euch auf einen gemeinsamen Abend voller Begegnungen, spannender Momente und vielleicht auch unerwarteter Wendungen.\n\nOb alte Bekannte oder neue Gesichter – jeder ist willkommen!\n\nWir freuen uns auf euch!",
+      "link": "https://vrc.group/AETHRP.8432",
+      "link_label": "",
+      "image": "images/news/cab1f6e8-377f39fe-78ce-4247-ac42-2e56eda3c11a.png",
+      "date": "2026-12-08",
+      "size": "medium",
+      "category": "vrchat",
+      "pinned": false,
+      "pin_label": "Wichtig"
+    },
     {
       "id": "3d08f31c",
       "title": "Änderung des Streamplans!",
