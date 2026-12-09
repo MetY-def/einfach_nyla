@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-08T07:11:16",
+  "updated": "2026-12-09T10:20:27",
   "items": [
+    {
+      "id": "05920795",
+      "title": "Horror Stream",
+      "text": "Werte Mümmlis seid gespannt, ein Horror Stream kündigt sich an.\nOma hat gebeten auf ihre Spinnen aufzupassen und Nyla mag bekanntlich keine Spinnen. ;)",
+      "link": "",
+      "link_label": "",
+      "image": "images/news/05920795-capsule_616x353.jpg",
+      "date": "2026-12-09",
+      "size": "medium",
+      "category": "gaming",
+      "pinned": false,
+      "pin_label": "Wichtig"
+    },
     {
       "id": "cab1f6e8",
       "title": "Gemeinsamer RP-Abend",
