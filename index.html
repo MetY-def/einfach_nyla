@@ -571,8 +571,10 @@ async function loadClips(){
   clipsLoaded=true;
   const st=document.getElementById('clipStatus'),grid=document.getElementById('clipGrid');
   try{
-    const res=await fetch(CLIPS_URL+'?t='+Date.now(),{cache:'no-store'});
-    const data=await res.json();
+    // 1) Datei data/clips.json (stündlich per GitHub aktualisiert), 2) sonst die Netlify-Funktion
+    let data=null;
+    try{const r1=await fetch('data/clips.json?t='+Date.now(),{cache:'no-store'});if(r1.ok){const j=await r1.json();if(j&&Array.isArray(j.data)&&j.data.length)data=j}}catch(e){}
+    if(!data){const res=await fetch(CLIPS_URL+'?t='+Date.now(),{cache:'no-store'});data=await res.json()}
     const sorted=data.data.sort((a,b)=>new Date(b.created_at)-new Date(a.created_at));
     st.style.display='none';grid.innerHTML='';
     sorted.forEach(clip=>{
