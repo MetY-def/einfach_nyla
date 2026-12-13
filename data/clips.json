@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-12T18:20:09+00:00",
+  "updated": "2026-12-13T07:59:12+00:00",
   "data": [
+    {
+      "id": "AstuteCourageousSangDxAbomb-CyoVpwA5JK883NqA",
+      "title": "Wenn das Auto auch keine lust auf Menschen hat",
+      "url": "https://www.twitch.tv/einfach_nyla/clip/AstuteCourageousSangDxAbomb-CyoVpwA5JK883NqA",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d3e940c3-e571-4089-a3c0-08c478326f15/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "duration": 30,
+      "view_count": 1,
+      "created_at": "2026-12-12T18:54:09Z"
+    },
+    {
+      "id": "FancyRenownedHerdMau5-CbX_ipdLpIFsLfIC",
+      "title": "Neue Erungenschaft: Kaffee Freigeschaltet",
+      "url": "https://www.twitch.tv/einfach_nyla/clip/FancyRenownedHerdMau5-CbX_ipdLpIFsLfIC",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/37c02fc9-08d0-436c-be80-77a6ce9c281e/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "duration": 23.6,
+      "view_count": 1,
+      "created_at": "2026-12-12T18:45:06Z"
+    },
     {
       "id": "DeafSmoothDadPeanutButterJellyTime-tJyazPS-SnSEyOwv",
       "title": "eine Neue Idee",
@@ -810,15 +828,6 @@
       "duration": 15,
       "view_count": 5,
       "created_at": "2025-12-14T17:32:12Z"
-    },
-    {
-      "id": "ResoluteTangentialSquidFutureMan-BTmI8WyKRnvGwqHA",
-      "title": "Mein Auto.",
-      "url": "https://www.twitch.tv/einfach_nyla/clip/ResoluteTangentialSquidFutureMan-BTmI8WyKRnvGwqHA",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d0956e4a-01dc-43bb-83d1-4a504d84f119/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "duration": 30,
-      "view_count": 6,
-      "created_at": "2025-12-12T19:29:48Z"
     }
   ]
 }
