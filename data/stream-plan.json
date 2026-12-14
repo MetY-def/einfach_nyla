@@ -1,5 +1,5 @@
 {
-  "week": 50,
+  "week": 51,
   "month": "Dezember 2026",
   "rows": [
     {
@@ -9,8 +9,8 @@
     },
     {
       "day": "DI",
-      "time": "",
-      "name": "Streamfrei"
+      "time": "18:00 – 21:00",
+      "name": "Schedule I"
     },
     {
       "day": "MI",
