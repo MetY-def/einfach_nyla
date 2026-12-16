@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-16T00:35:59",
+  "updated": "2026-12-16T23:15:43",
   "items": [
+    {
+      "id": "d738076c",
+      "title": "Die Decks laufen warm",
+      "text": "Am 18.12. Wird es nach langer Zeit endlich wieder Musik auf's Trommelfell geben.",
+      "link": "",
+      "link_label": "",
+      "image": "",
+      "date": "2026-12-16",
+      "size": "large",
+      "category": "musik",
+      "pinned": true,
+      "pin_label": "Wichtig"
+    },
     {
       "id": "1d90fd2e",
       "title": "Planänderung",
