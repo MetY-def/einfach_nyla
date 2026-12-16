@@ -117,13 +117,14 @@
       100% { opacity:0; transform:translate3d(var(--drift),112vh,0) rotate(var(--spin)); }
     }
     #aetheria-seasonal-effects .aep-sparkle {
+      top:var(--y); left:var(--x);
       color:#e7d2ff; font-size:var(--size);
       text-shadow:0 0 8px #c4a3ff,0 0 18px rgba(255,226,164,.75);
-      animation-name:aep-twinkle;
+      animation:aep-twinkle var(--duration) ease-in-out var(--delay) infinite;
     }
     @keyframes aep-twinkle {
-      0%,100% { opacity:0; transform:translateY(-10vh) scale(.5); }
-      35%,65% { opacity:var(--alpha); transform:translate3d(var(--drift),50vh,0) scale(1.2) rotate(180deg); }
+      0%,100% { opacity:0; }
+      45%,55% { opacity:var(--alpha); }
     }
     @media (prefers-reduced-motion:reduce) {
       #aetheria-seasonal-effects { display:none !important; }
@@ -150,8 +151,9 @@
     const vars = {
       "--x": `${random(0, 100)}%`,
       "--size": `${size}px`,
-      "--duration": `${random(type === "ghost" ? 16 : 11, type === "ghost" ? 32 : 30)}s`,
-      "--delay": `${-random(0, 26)}s`,
+      "--duration": `${random(type === "ghost" ? 16 : type === "sparkle" ? 5 : 11, type === "ghost" ? 32 : type === "sparkle" ? 9 : 30)}s`,
+      "--delay": `${-random(0, type === "sparkle" ? 9 : 26)}s`,
+      "--y": `${random(5, 90)}%`,
       "--drift": `${random(-155, 155)}px`,
       "--spin": `${random(-420, 420)}deg`,
       "--alpha": random(type === "ghost" ? .32 : .4, type === "ghost" ? .62 : .9).toFixed(2),
