@@ -22,7 +22,7 @@
   // Automatische Jahreszeiten anhand des lokalen Datums der Besucher.
   let effect = "";
   if (preview) {
-    effect = preview;
+    effect = preview === "christmas" ? "winter" : preview;
   } else if (month === 12 || month === 1) {
     effect = "winter";                         // 01.12. – 31.01.
   } else if (month === 10) {
@@ -91,15 +91,23 @@
     }
     #aetheria-seasonal-effects .aep-leaf {
       color:#d9a64e; font-size:var(--size); text-shadow:0 1px 5px rgba(231,151,53,.3);
+      animation-name:aep-leaf-wind;
+    }
+    @keyframes aep-leaf-wind {
+      0% { opacity:0; transform:translate3d(-12vw,-12vh,0) rotate(-35deg); }
+      12%,86% { opacity:var(--alpha,.8); }
+      50% { transform:translate3d(var(--sway),48vh,0) rotate(190deg); }
+      100% { opacity:0; transform:translate3d(var(--travel-x),112vh,0) rotate(var(--spin,300deg)); }
     }
     #aetheria-seasonal-effects .aep-leaf:nth-child(3n+2) { color:#b96c3c; }
     #aetheria-seasonal-effects .aep-leaf:nth-child(3n) { color:#b7a34f; }
     #aetheria-seasonal-effects .aep-ghost {
+      top:var(--start-y); left:var(--start-x);
       width:var(--size); height:calc(var(--size)*1.16); border-radius:52% 52% 13% 13%;
       background:linear-gradient(145deg,rgba(255,255,255,.78),rgba(174,151,255,.48));
       border:1px solid rgba(255,255,255,.55);
       box-shadow:0 0 14px rgba(193,158,255,.5),inset 0 0 12px rgba(255,255,255,.25);
-      filter:hue-rotate(var(--hue)); animation-name:aep-ghost-float;
+      filter:hue-rotate(var(--hue)); animation-name:aep-ghost-cross;
     }
     #aetheria-seasonal-effects .aep-ghost:before {
       content:""; position:absolute; left:22%; top:34%; width:9%; height:9%;
@@ -110,17 +118,35 @@
       content:""; position:absolute; left:0; right:0; bottom:-1px; height:18%;
       background:radial-gradient(ellipse at 20% 0,transparent 45%,rgba(255,255,255,.25) 48% 65%,transparent 68%) 0 0/50% 100% repeat-x;
     }
-    @keyframes aep-ghost-float {
-      0% { opacity:0; transform:translate3d(0,-10vh,0) rotate(-8deg); }
+    @keyframes aep-ghost-cross {
+      0% { opacity:0; transform:translate3d(0,0,0) rotate(var(--angle)); }
       12%,82% { opacity:var(--alpha); }
-      50% { transform:translate3d(var(--sway),48vh,0) rotate(8deg) scale(1.08); }
-      100% { opacity:0; transform:translate3d(var(--drift),112vh,0) rotate(var(--spin)); }
+      50% { transform:translate3d(var(--mid-x),var(--mid-y),0) rotate(var(--angle)) scale(1.08); }
+      100% { opacity:0; transform:translate3d(var(--end-x),var(--end-y),0) rotate(var(--angle)); }
     }
     #aetheria-seasonal-effects .aep-sparkle {
-      top:var(--y); left:var(--x);
       color:#e7d2ff; font-size:var(--size);
       text-shadow:0 0 8px #c4a3ff,0 0 18px rgba(255,226,164,.75);
-      animation:aep-twinkle var(--duration) ease-in-out var(--delay) infinite;
+      animation-name:aep-twinkle;
+    }
+    #aetheria-seasonal-effects .aep-firework {
+      position:absolute; top:var(--fy); left:var(--fx); width:0; height:0;
+      animation:aep-firework-burst var(--duration) ease-out var(--delay) infinite;
+    }
+    #aetheria-seasonal-effects .aep-firework-ray {
+      position:absolute; left:0; top:0; width:4px; height:4px; border-radius:50%;
+      background:var(--firework-color); box-shadow:0 0 8px 2px var(--firework-color);
+      transform:translate(-50%,-50%); animation:aep-firework-ray var(--duration) ease-out var(--delay) infinite;
+    }
+    @keyframes aep-firework-burst {
+      0%,8% { opacity:0; }
+      18%,70% { opacity:1; }
+      100% { opacity:0; }
+    }
+    @keyframes aep-firework-ray {
+      0% { opacity:0; transform:translate(-50%,-50%) scale(.2); }
+      18% { opacity:1; }
+      100% { opacity:0; transform:translate(-50%,-50%) translate(var(--ray-x),var(--ray-y)) scale(.35); }
     }
     @keyframes aep-twinkle {
       0%,100% { opacity:0; }
@@ -151,15 +177,33 @@
     const vars = {
       "--x": `${random(0, 100)}%`,
       "--size": `${size}px`,
-      "--duration": `${random(type === "ghost" ? 16 : type === "sparkle" ? 5 : 11, type === "ghost" ? 32 : type === "sparkle" ? 9 : 30)}s`,
-      "--delay": `${-random(0, type === "sparkle" ? 9 : 26)}s`,
-      "--y": `${random(5, 90)}%`,
+      "--duration": `${random(type === "ghost" ? 15 : 11, type === "ghost" ? 25 : 30)}s`,
+      "--delay": `${-random(0, 26)}s`,
       "--drift": `${random(-155, 155)}px`,
       "--spin": `${random(-420, 420)}deg`,
       "--alpha": random(type === "ghost" ? .32 : .4, type === "ghost" ? .62 : .9).toFixed(2),
       "--hue": `${random(0, 340)}deg`,
-      "--sway": `${random(-40, 40)}px`
+      "--sway": `${random(-40, 40)}px`,
+      "--travel-x": `${random(28, 72)}vw`
     };
+    if (type === "ghost") {
+      // Jede Spukgestalt kreuzt den Bildschirm auf einer eigenen diagonalen Flugbahn.
+      const fromLeft = Math.random() < .5;
+      const startX = fromLeft ? -12 : 112;
+      const endX = fromLeft ? 112 : -12;
+      const startY = random(-5, 95);
+      const endY = random(-5, 95);
+      const dx = (endX - startX) * window.innerWidth / 100;
+      const dy = (endY - startY) * window.innerHeight / 100;
+      const angle = Math.atan2(dy, dx) * 180 / Math.PI + 90;
+      vars["--start-x"] = `${startX}vw`;
+      vars["--start-y"] = `${startY}vh`;
+      vars["--end-x"] = `${endX - startX}vw`;
+      vars["--end-y"] = `${endY - startY}vh`;
+      vars["--mid-x"] = `${(endX - startX) * .5}vw`;
+      vars["--mid-y"] = `${(endY - startY) * .5}vh`;
+      vars["--angle"] = `${angle}deg`;
+    }
     Object.entries(vars).forEach(([key, value]) => node.style.setProperty(key, value));
     layer.appendChild(node);
   }
@@ -171,7 +215,7 @@
   } else if (effect === "summer") {
     for (let i = 0; i < 38; i++) addParticle("firefly");
   } else if (effect === "autumn") {
-    const leaves = ["✦", "❧", "◆"];
+    const leaves = ["🍂", "🍁", "🍃"];
     for (let i = 0; i < 35; i++) addParticle("leaf", leaves[i % leaves.length]);
   } else if (effect === "halloween") {
     for (let i = 0; i < 13; i++) addParticle("ghost");
@@ -182,6 +226,29 @@
     for (let i = 0; i < 17; i++) addParticle("sparkle", "✦");
   }
   if (newYear) {
-    for (let i = 0; i < 34; i++) addParticle("sparkle", "✧");
+    const colors = ["#ffd36e", "#ff8fc7", "#9edcff", "#d5b5ff", "#ffffff"];
+    for (let i = 0; i < 7; i++) {
+      const burst = document.createElement("span");
+      burst.className = "aep-firework";
+      burst.style.setProperty("--fx", `${random(12, 88)}vw`);
+      burst.style.setProperty("--fy", `${random(12, 62)}vh`);
+      burst.style.setProperty("--duration", `${random(2.8, 4.8)}s`);
+      burst.style.setProperty("--delay", `${-random(0, 4.5)}s`);
+      layer.appendChild(burst);
+
+      const rayCount = 22;
+      for (let j = 0; j < rayCount; j++) {
+        const ray = document.createElement("span");
+        ray.className = "aep-firework-ray";
+        const angle = (Math.PI * 2 * j) / rayCount + random(-0.08, 0.08);
+        const distance = random(42, 105);
+        ray.style.setProperty("--ray-x", `${Math.cos(angle) * distance}px`);
+        ray.style.setProperty("--ray-y", `${Math.sin(angle) * distance}px`);
+        ray.style.setProperty("--firework-color", colors[Math.floor(random(0, colors.length))]);
+        ray.style.setProperty("--duration", burst.style.getPropertyValue("--duration"));
+        ray.style.setProperty("--delay", burst.style.getPropertyValue("--delay"));
+        burst.appendChild(ray);
+      }
+    }
   }
 })();
