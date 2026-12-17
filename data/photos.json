@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-12T10:49:24",
+  "updated": "2026-12-17T15:47:32",
   "photos": [
+    {
+      "id": "261217-862fc2",
+      "title": "",
+      "album": "",
+      "date": "2026-12-17",
+      "thumb": "images/fotos/261217-862fc2-t.webp",
+      "image": "images/fotos/261217-862fc2.webp",
+      "w": 520,
+      "h": 293,
+      "section": "bilder"
+    },
+    {
+      "id": "261217-f0f785",
+      "title": "",
+      "album": "",
+      "date": "2026-12-17",
+      "thumb": "images/fotos/261217-f0f785-t.webp",
+      "image": "images/fotos/261217-f0f785.webp",
+      "w": 520,
+      "h": 293,
+      "section": "bilder"
+    },
     {
       "id": "261212-d687bc",
       "title": "f572aff5 12b4 4c3e bbe1 54ed53797977",
