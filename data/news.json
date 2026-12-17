@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-16T23:15:43",
+  "updated": "2026-12-17T14:45:39",
   "items": [
+    {
+      "id": "f7bcd71b",
+      "title": "Planänderung",
+      "text": "Heute Abend gibt es noch einmal eine kleine änderung.\nEspresso Tycoon macht doch gut Spaß, darum wird heute Abend weiter gespielt.",
+      "link": "",
+      "link_label": "",
+      "image": "",
+      "date": "2026-12-17",
+      "size": "medium",
+      "category": "gaming",
+      "pinned": false,
+      "pin_label": "Wichtig"
+    },
     {
       "id": "d738076c",
       "title": "Die Decks laufen warm",
