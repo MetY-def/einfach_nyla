@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T15:10:33",
+  "updated": "2026-12-17T15:10:44",
   "items": [
     {
       "id": "33245e5d",
@@ -25,19 +25,6 @@
       "size": "medium",
       "category": "gaming",
       "pinned": false,
-      "pin_label": "Wichtig"
-    },
-    {
-      "id": "3d08f31c",
-      "title": "Kleine Ankündigung!",
-      "text": "Die DJ-Streams werden in Zukunft nach wie vor, zu den gewohnten Zeiten stattfinden.\n\nMusik:\nDienstag: Tuesday Tunes 20:00 - 21:00 Uhr\nFreitag: Naughty Mischiefnight 20:00 - 21:00 Uhr\nSonntag: Morning Grove Sunday 11:00 - 12:00 Uhr\n\nDesweiteren werden die Spontanitäten, so nicht mehr stattfinden, um jeden die Möglichkeit zu geben, an den Streams teilnehmen zu können.",
-      "link": "",
-      "link_label": "",
-      "image": "images/news/3d08f31c-logo16x9.png",
-      "date": "2026-12-17",
-      "size": "large",
-      "category": "musik",
-      "pinned": true,
       "pin_label": "Wichtig"
     },
     {
