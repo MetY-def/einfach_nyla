@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-19T00:32:51+00:00",
+  "updated": "2026-12-19T17:39:45+00:00",
   "data": [
+    {
+      "id": "AntsyTsundereShrewPrimeMe-bVLA2xcROnyEX4ZE",
+      "title": "Wenn der SpeedRunner aus einem Kickt",
+      "url": "https://www.twitch.tv/einfach_nyla/clip/AntsyTsundereShrewPrimeMe-bVLA2xcROnyEX4ZE",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/96fc9400-49a9-4d3c-867d-853a9c77fb9d/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "duration": 24.6,
+      "view_count": 1,
+      "created_at": "2026-12-19T15:13:19Z"
+    },
     {
       "id": "EagerCrypticClipsdadNerfRedBlaster-HmAeOpzoV3p93KoH",
       "title": "Ach du Gelbe Neune",
@@ -891,15 +900,6 @@
       "duration": 60,
       "view_count": 13,
       "created_at": "2025-12-27T17:32:39Z"
-    },
-    {
-      "id": "VibrantWonderfulApeBCWarrior-NNjqx0b8gk9cRYjO",
-      "title": "Das geht auf OnlyFans.",
-      "url": "https://www.twitch.tv/einfach_nyla/clip/VibrantWonderfulApeBCWarrior-NNjqx0b8gk9cRYjO",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/9254ec04-6ca5-4aeb-aae3-99509875061d/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "duration": 30,
-      "view_count": 14,
-      "created_at": "2025-12-24T21:54:36Z"
     }
   ]
 }
