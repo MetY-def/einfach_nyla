@@ -309,8 +309,6 @@ main.bleed{overflow-x:visible}
 .pm img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
 .pm img.cv{object-fit:cover}
 .pm img.bg{inset:-10%;width:120%;height:120%;object-fit:cover;filter:blur(12px) brightness(.6) saturate(1.2)}
-.kontakt{margin-top:2rem;max-width:520px}
-.kontakt .hint{margin:.8rem 0 0;font-size:.85rem;color:var(--mute)}
 .hb{display:inline-flex;align-items:center;gap:.45rem;padding:.1rem .35rem;border:0;background:none;cursor:pointer;color:#c4b2d6;line-height:1;transition:transform .15s,color .15s}
 .hb:hover{transform:scale(1.12)}
 .hb i{font-style:normal;font-size:1.9rem;line-height:1}
@@ -325,6 +323,11 @@ main.bleed{overflow-x:visible}
 .lb .hb.lbh b{font-size:1.1rem;color:#f4e6ee}
 .lb .hb.lbh.on,.lb .hb.lbh.on b{color:#b98bff}
 .toast{position:fixed;left:50%;bottom:1.6rem;transform:translateX(-50%);z-index:2000;max-width:92vw;padding:.65rem 1.1rem;border:1px solid var(--pink);border-radius:10px;background:#1b0730;color:#f4e6ee;font-size:.92rem;box-shadow:0 6px 20px #000a}
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:900}
+#snow[hidden]{display:none}
+#snowBtn{position:fixed;left:12px;bottom:12px;z-index:901;width:38px;height:38px;padding:0;border-radius:50%;border:1px solid var(--line);background:#150820cc;color:#d6ecff;font-size:1.15rem;line-height:1;cursor:pointer;opacity:.75;backdrop-filter:blur(4px)}
+#snowBtn:hover{opacity:1;border-color:var(--pink)}
+#snowBtn.off{opacity:.4;color:#8a7aa8}
 </style>
 </head>
 <body>
@@ -366,7 +369,6 @@ main.bleed{overflow-x:visible}
     <a class="soc" href="https://www.youtube.com/channel/UCLgxtNxTCaDegJPW9U_cwjQ" target="_blank" rel="noopener"><span class="ic" style="color:#ff0000"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></span><span class="nm">YouTube</span><span class="sb">Videos &amp; Content</span></a>
     <a class="soc" href="https://bsky.app/profile/xmetyx.bsky.social" target="_blank" rel="noopener"><span class="ic" style="color:#1185fe"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"/></svg></span><span class="nm">Bluesky</span><span class="sb">Updates &amp; Posts</span></a>
     <a class="soc" href="https://www.tiktok.com/@einfach_mety" target="_blank" rel="noopener"><span class="ic" style="color:#000000"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></span><span class="nm">TikTok</span><span class="sb">Shorts &amp; Clips</span></a>
-    <a class="soc" href="https://discord.gg/bCM5s7dnZ2" target="_blank" rel="noopener"><span class="ic" style="color:#5865f2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg></span><span class="nm">Discord</span><span class="sb">Join the community</span></a>
   </div>
   <div class="home-two">
     <div class="card stream-plan nw">
@@ -549,18 +551,14 @@ main.bleed{overflow-x:visible}
   <p>Ob Gaming, Musik, gemütliche Streams oder einfach eine gute Zeit miteinander – ich freue mich über jeden, der Teil meiner kleinen Welt werden möchte.</p>
   <p>Schön, dass du hier bist!</p>
   <p>Kiss, Nyla 💋</p>
-  <div class="card kontakt">
-    <h3>Kontakt</h3>
-    <p>Du möchtest mir schreiben? Öffne bei Discord ein Ticket im Kanal „Kontakt Nyla“.</p>
-    <a class="btn" href="https://discord.gg/ukU96rjN64" target="_blank" rel="noopener">Kontakt Nyla</a>
-    <p class="hint">Du brauchst dafür einen Discord-Account.</p>
-  </div>
 </section>
 
 </main>
 <footer>DJ Nyla</footer>
 <div id="nm" class="nm" hidden><div class="nmb" role="dialog" aria-modal="true"><button class="nx" type="button" aria-label="Schließen">&#10005;</button><div id="nmc"></div></div></div>
 <div id="lb" class="nm lb" hidden><button class="nx" id="lbX" type="button" aria-label="Schließen">&#10005;</button><button class="lbn" id="lbP" type="button" aria-label="Voriges Foto">&lsaquo;</button><figure class="lbf"><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure><button class="lbn r" id="lbN" type="button" aria-label="Nächstes Foto">&rsaquo;</button></div>
+<canvas id="snow" aria-hidden="true"></canvas>
+<button id="snowBtn" type="button" aria-label="Schnee an oder aus" aria-pressed="true">&#10052;</button>
 <script>
 const pages=[...document.querySelectorAll('.page')].map(p=>p.id);
 function go(id){location.hash=id}
@@ -966,6 +964,42 @@ loadPhotos();
   if(fr&&window.ResizeObserver)new ResizeObserver(later).observe(fr);
   later();
 })();
+
+/* ---- Schnee ---- */
+(function(){
+  const MODUS='winter';   // 'winter' = 20. November bis 15. Januar, 'immer' = das ganze Jahr, 'aus' = nie
+  const cv=document.getElementById('snow'),btn=document.getElementById('snowBtn');
+  if(!cv||!btn)return;
+  const d=new Date(),md=(d.getMonth()+1)*100+d.getDate(),saison=md>=1120||md<=115;
+  const weg=()=>{btn.remove();cv.remove()};
+  if(MODUS==='aus'||(MODUS==='winter'&&!saison)||matchMedia('(prefers-reduced-motion: reduce)').matches){weg();return}
+  const ctx=cv.getContext&&cv.getContext('2d');if(!ctx){weg();return}
+  let on=true;try{on=localStorage.getItem('nylaSnow')!=='aus'}catch(e){}
+  let W=0,H=0,flakes=[],raf=0;
+  const mk=init=>{const r=1+Math.random()*2.6;return{x:Math.random()*W,y:init?Math.random()*H:-10,r,v:.35+r*.28+Math.random()*.4,p:Math.random()*6.28,s:.4+Math.random()*.9,a:.45+Math.random()*.45}};
+  function size(){
+    const dpr=Math.min(2,devicePixelRatio||1);W=innerWidth;H=innerHeight;
+    cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+    const n=Math.round(Math.min(W<700?55:130,W*H/14000));
+    while(flakes.length<n)flakes.push(mk(true));flakes.length=n;
+  }
+  function tick(){
+    ctx.clearRect(0,0,W,H);ctx.fillStyle='#fff';
+    for(const f of flakes){
+      f.y+=f.v;f.p+=.012*f.s;f.x+=Math.sin(f.p)*.5+.12;
+      if(f.y>H+10||f.x>W+10||f.x<-10){const n=mk(false);Object.assign(f,n);f.x=Math.random()*W}
+      ctx.globalAlpha=f.a;ctx.beginPath();ctx.arc(f.x,f.y,f.r,0,6.283);ctx.fill();
+    }
+    ctx.globalAlpha=1;raf=requestAnimationFrame(tick);
+  }
+  const start=()=>{if(!raf){cv.hidden=false;raf=requestAnimationFrame(tick)}};
+  const stop=()=>{cancelAnimationFrame(raf);raf=0;ctx.clearRect(0,0,W,H);cv.hidden=true};
+  const ui=()=>{btn.classList.toggle('off',!on);btn.setAttribute('aria-pressed',String(on));btn.title=on?'Schnee ausschalten':'Schnee einschalten'};
+  btn.onclick=()=>{on=!on;try{localStorage.setItem('nylaSnow',on?'an':'aus')}catch(e){};ui();on?start():stop()};
+  addEventListener('resize',size);
+  document.addEventListener('visibilitychange',()=>{if(document.hidden){cancelAnimationFrame(raf);raf=0}else if(on)start()});
+  size();ui();if(on)start();else cv.hidden=true;
+})();
 window.addEventListener('hashchange',render);
 document.querySelector('nav a[href="#socials"]').addEventListener('click',()=>{if(location.hash==='#socials')render()});
 render();
@@ -1067,6 +1101,5 @@ async function loadNews(){
 loadNews();
 
 </script>
-<script src="scripts/AetheriaRP-Seasonal-Effects.js" defer></script>
 </body>
 </html>
