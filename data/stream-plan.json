@@ -1,41 +1,41 @@
 {
-  "week": 51,
+  "week": 52,
   "month": "Dezember 2026",
   "rows": [
     {
       "day": "MO",
-      "time": "18:00 – 21:00",
-      "name": "Cyberpunk 2077"
+      "time": "",
+      "name": "Keine Termine"
     },
     {
       "day": "DI",
-      "time": "18:00 – 21:00",
-      "name": "Schedule I"
+      "time": "",
+      "name": "Keine Termine"
     },
     {
       "day": "MI",
-      "time": "18:00 – 21:00",
-      "name": "Ghostrunner"
+      "time": "",
+      "name": "Keine Termine"
     },
     {
       "day": "DO",
-      "time": "18:00 – 21:00",
-      "name": "Espresso Tycoon"
+      "time": "",
+      "name": "Keine Termine"
     },
     {
       "day": "FR",
-      "time": "",
-      "name": "Streamfrei"
+      "time": "12:00 – 18:00",
+      "name": "Weihnachts Stream"
     },
     {
       "day": "SA",
-      "time": "",
-      "name": "Streamfrei"
+      "time": "12:00 – 18:00",
+      "name": "Weihnachts Stream"
     },
     {
       "day": "SO",
       "time": "",
-      "name": "Streamfrei"
+      "name": "Keine Termine"
     }
   ]
 }
