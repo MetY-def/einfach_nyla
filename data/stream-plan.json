@@ -4,8 +4,8 @@
   "rows": [
     {
       "day": "MO",
-      "time": "",
-      "name": "Keine Termine"
+      "time": "18:00 – 21:00",
+      "name": "Cyberpunk 2077"
     },
     {
       "day": "DI",
@@ -14,13 +14,13 @@
     },
     {
       "day": "MI",
-      "time": "",
-      "name": "Keine Termine"
+      "time": "18:00 – 21:00",
+      "name": "Cyberpunk 2077"
     },
     {
       "day": "DO",
       "time": "",
-      "name": "Keine Termine"
+      "name": "Streamfrei"
     },
     {
       "day": "FR",
