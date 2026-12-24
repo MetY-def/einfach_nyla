@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-20T05:38:37",
+  "updated": "2026-12-24T11:11:33",
   "items": [
+    {
+      "id": "65d5be84",
+      "title": "Frohe Weihnachten",
+      "text": "Ich wünsche euch allen ein frohes Fest und besinnliche Tage mit euren liebsten.",
+      "link": "",
+      "link_label": "",
+      "image": "images/news/65d5be84-VRChat_2026-12-17_15-37-32.461_1920x1080.png",
+      "date": "2026-12-24",
+      "size": "large",
+      "category": "",
+      "pinned": false,
+      "pin_label": "Wichtig"
+    },
     {
       "id": "33245e5d",
       "title": "Kleine Ankündigung!",
