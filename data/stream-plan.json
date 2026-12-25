@@ -24,18 +24,18 @@
     },
     {
       "day": "FR",
-      "time": "21:00 – 22:30",
-      "name": "Naughty Mischiefnight"
+      "time": "",
+      "name": "Keine Termine"
     },
     {
       "day": "SA",
       "time": "",
-      "name": "Streamfrei"
+      "name": "Keine Termine"
     },
     {
       "day": "SO",
-      "time": "11:00 – 12:00",
-      "name": "Morning Grove Sunday"
+      "time": "",
+      "name": "Keine Termine"
     }
   ]
 }
