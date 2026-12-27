@@ -1,11 +1,11 @@
 {
-  "week": 52,
+  "week": 53,
   "month": "Dezember 2026",
   "rows": [
     {
       "day": "MO",
-      "time": "18:00 – 21:00",
-      "name": "Cyberpunk 2077"
+      "time": "",
+      "name": "Keine Termine"
     },
     {
       "day": "DI",
@@ -14,13 +14,13 @@
     },
     {
       "day": "MI",
-      "time": "20:00 – 21:00",
-      "name": "Tuesday Tunes"
+      "time": "",
+      "name": "Keine Termine"
     },
     {
       "day": "DO",
       "time": "",
-      "name": "Streamfrei"
+      "name": "Keine Termine"
     },
     {
       "day": "FR",
