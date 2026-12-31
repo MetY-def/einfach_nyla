@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-25T23:06:45",
+  "updated": "2026-12-31T22:40:45",
   "items": [
+    {
+      "id": "ad023dc0",
+      "title": "Frohes neues Jahr 2027",
+      "text": "Ich wünsche allen ein frohes neues Jahr!\nPasst auf euch und eure liebsten auf.",
+      "link": "",
+      "link_label": "",
+      "image": "images/news/ad023dc0-VRChat_2026-12-18_22-15-12.524_1080x1920.png",
+      "date": "2026-12-31",
+      "size": "large",
+      "category": "",
+      "pinned": false,
+      "pin_label": "Wichtig"
+    },
     {
       "id": "86e9dc63",
       "title": "Eine endgültige Ankündigung",
